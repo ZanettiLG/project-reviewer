@@ -1,0 +1,22 @@
+{
+  "name": "@reviewer/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "reviewer": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "cli": "node dist/index.js"
+  },
+  "dependencies": {
+    "@reviewer/core": "*",
+    "@reviewer/pipeline": "*",
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}
