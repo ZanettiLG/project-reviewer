@@ -8,8 +8,5 @@
     },
     "search.exclude": {
         ".github/workflows/*.lock.yml": true
-    },
-    "chat.inputVariables": {
-        "stitchApiKey": ""
     }
 }
