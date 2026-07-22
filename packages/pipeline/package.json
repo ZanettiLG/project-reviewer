@@ -1,0 +1,28 @@
+{
+  "name": "@reviewer/pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@reviewer/core": "*",
+    "langchain": "^1.0.0",
+    "@langchain/openai": "^1.0.0",
+    "@langchain/langgraph": "^1.0.0",
+    "@langchain/core": "^1.0.0",
+    "langsmith": "^0.3.0",
+    "simple-git": "^3.27.0",
+    "@octokit/rest": "^21.1.0",
+    "@octokit/plugin-throttling": "^9.4.0",
+    "p-limit": "^6.2.0",
+    "zod": "^3.24.2"
+  }
+}
